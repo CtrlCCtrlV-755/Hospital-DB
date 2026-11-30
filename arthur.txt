@@ -110,6 +110,23 @@ VALUES ('Marcos dos Santos', '29', '21910271037', '4183208292', 'alergia a picad
 
 INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico)
 VALUES ('Amanda Fernandez', '31', '48204720528', '4197392582', 'corte no antebraço');
-        
+
+
+tabela: convenios
+
+INSERT into convenios (tipo_convenio)
+VALUES ('individual ou familiar');
+
+INSERT into convenios (tipo_convenio)
+VALUES ('coletivo empresarial');
+
+INSERT INTO convenios (tipo_convenio)
+VALUES ('coletivo por adesao');
+
+INSERT INTO convenios (tipo_convenio)
+VALUES ('ambulatorial');
+
+INSERT INTO convenios (tipo_convenio)
+VALUES ('hospitalar sem obstetricia');
 
         
