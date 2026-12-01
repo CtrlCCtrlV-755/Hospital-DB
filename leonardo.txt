@@ -7,3 +7,62 @@ id INT AUTO_INCREMENT,
     FOREIGN KEY (id) REFERENCES funcionarios(id),
     placa_veiculo INT NOT NULL
 );
+
+----------- AMBULANCIA -------------------------
+
+INSERT INTO ambulancias (nome, placa_veiculo)
+VALUES ('ambulancia_01', '735636');
+
+
+INSERT INTO ambulancias (nome, placa_veiculo)
+VALUES ('ambulancia_02', '938365');
+
+
+
+INSERT INTO ambulancias (nome, placa_veiculo)
+VALUES ('ambulancia_03', '93763');
+
+
+
+INSERT INTO ambulancias (nome, placa_veiculo)
+VALUES ('ambulancia_04', '635343');
+
+
+INSERT INTO ambulancias (nome, placa_veiculo)
+VALUES ('ambulancia_05', '892625);
+
+
+INSERT INTO ambulancias (nome, placa_veiculo)
+VALUES ('ambulancia_06', '9272863');
+
+INSERT INTO ambulancias (nome, placa_veiculo)
+VALUES ('ambulancia_07', '93735');
+
+INSERT INTO ambulancias (nome, placa_veiculo)
+VALUES ('ambulancia_08', '466737');
+
+INSERT INTO ambulancias (nome, placa_veiculo)
+VALUES ('ambulancia_09', '19853');
+
+INSERT INTO ambulancias (nome, placa_veiculo)
+VALUES ('ambulancia_10', '982653');
+
+
+
+---------------- PACIENTES ------------------
+
+INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico)
+VALUES ('jair pinto', '67', '23167509821', '41 92393276', 'corto o dedão com a faca');
+
+
+INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico)
+VALUES ('jair pinto', '67', '23167509821', '41 92393276', 'corto o dedão com a faca');
+
+INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico)
+VALUES ('larissa ferreira', '17', '41893563','dor de garganta','2782542821');
+/  
+
+
+
+INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico)
+VALUES ('mathues sukuna da silva', '16', '735359821', '3786353', 'enxaqueca, dor de garganta, febre');
