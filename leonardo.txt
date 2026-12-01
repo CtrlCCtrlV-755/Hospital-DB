@@ -11,58 +11,39 @@ id INT AUTO_INCREMENT,
 ----------- AMBULANCIA -------------------------
 
 INSERT INTO ambulancias (nome, placa_veiculo)
-VALUES ('ambulancia_01', '735636');
-
-
-INSERT INTO ambulancias (nome, placa_veiculo)
-VALUES ('ambulancia_02', '938365');
-
-
-
-INSERT INTO ambulancias (nome, placa_veiculo)
-VALUES ('ambulancia_03', '93763');
-
-
-
-INSERT INTO ambulancias (nome, placa_veiculo)
-VALUES ('ambulancia_04', '635343');
-
-
-INSERT INTO ambulancias (nome, placa_veiculo)
-VALUES ('ambulancia_05', '892625);
-
-
-INSERT INTO ambulancias (nome, placa_veiculo)
-VALUES ('ambulancia_06', '9272863');
-
-INSERT INTO ambulancias (nome, placa_veiculo)
-VALUES ('ambulancia_07', '93735');
-
-INSERT INTO ambulancias (nome, placa_veiculo)
-VALUES ('ambulancia_08', '466737');
-
-INSERT INTO ambulancias (nome, placa_veiculo)
-VALUES ('ambulancia_09', '19853');
-
-INSERT INTO ambulancias (nome, placa_veiculo)
-VALUES ('ambulancia_10', '982653');
+('ambulancia_01', '735636');
+('ambulancia_02', '938365');
+('ambulancia_03', '93763');
+('ambulancia_04', '635343');
+('ambulancia_05', '892625);
+('ambulancia_06', '9272863');
+('ambulancia_07', '93735');
+('ambulancia_08', '466737');
+('ambulancia_09', '19853');
+('ambulancia_10', '982653');
 
 
 
 ---------------- PACIENTES ------------------
 
-INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico)
-VALUES ('jair pinto', '67', '23167509821', '41 92393276', 'corto o dedão com a faca');
+INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico) VALUES
+('jair pinto', '67', '23167509821', '41 92393276', 'corto o dedão com a faca');
+('jair pinto', '67', '23167509821', '41 92393276', 'corto o dedão com a faca');
+('larissa ferreira', '17', '41893563','dor de garganta','2782542821');
+('mathues sukuna da silva', '16', '735359821', '3786353', 'enxaqueca, dor de garganta, febre');
+('arthur stark', '17', '678598522', '2867353', 'dor de barriga, diarreia');
 
 
-INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico)
-VALUES ('jair pinto', '67', '23167509821', '41 92393276', 'corto o dedão com a faca');
+----------- ESTOQUE DE ALIMENTOS --------------------------------
 
-INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico)
-VALUES ('larissa ferreira', '17', '41893563','dor de garganta','2782542821');
-/  
-
-
-
-INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico)
-VALUES ('mathues sukuna da silva', '16', '735359821', '3786353', 'enxaqueca, dor de garganta, febre');
+INSERT INTO estoque_alimentos (quantidade, status, data_validade) VALUES
+(50, 'Disponível', '2027-01-15'),
+(30, 'Disponível', '2027-02-20'),
+(100, 'Baixo estoque', '2027-03-10'),
+(15, 'Disponível', '2026-12-20'),
+(5, 'Crítico', '2026-12-10'),
+(80, 'Disponível', '2027-04-05'),
+(40, 'Vencido', '2026-11-15'),
+(20, 'Baixo estoque', '2027-01-30'),
+(60, 'Disponível', '2027-05-12'),
+(10, 'Crítico', '2026-12-25');
