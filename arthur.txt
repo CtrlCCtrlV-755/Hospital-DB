@@ -44,9 +44,10 @@ CREATE TABLE estacionamento (
         id INT AUTO_INCREMENT PRIMARY KEY,
         numero INT NOT NULL,
         bloco INT NOT NULL,
-        status BOOLEAN DEFAULT 1
+        status VARCHAR(100) NOT NULL
         );
-        
+
+
 CREATE TABLE cantina (
         id INT AUTO_INCREMENT PRIMARY KEY,
         lote VARCHAR(50) NOT Null UNIQUE,
@@ -194,6 +195,22 @@ VALUES ('3', '20');
 INSERT INTO consultórios_medicos (bloco, numero)
 VALUES ('3', '21');
 
+tabela quartos
 
+INSERT INTO quartos (numero, bloco, status)
+VALUES ('1', '1', 'ocupado');
+
+INSERT INTO quartos (numero, bloco, status)
+VALUES ('2', '1', 'ocupado');
+
+INSERT INTO quartos (numero, bloco, status)
+VALUES ('3', '1', 'ocupado');
+
+INSERT INTO quartos (numero, bloco, status)
+VALUES ('4', '1', 'ocupado');
+
+
+
+v
 
         
