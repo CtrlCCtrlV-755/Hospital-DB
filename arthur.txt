@@ -28,9 +28,9 @@ CREATE TABLE estacionamento (
 
 	CREATE TABLE convenios(
         id INT AUTO_INCREMENT PRIMARY KEY,
-        cpf_paciente VARCHAR(11) UNIQUE NOT NULL,
         tipo_convenio VARCHAR(100),
-        tempo_convenio DATETIME
+        preco decimal (10,2) NOT NULL
+
         );
 
  CREATE TABLE produtos_limpeza_e_higiene(
@@ -44,9 +44,10 @@ CREATE TABLE estacionamento (
         id INT AUTO_INCREMENT PRIMARY KEY,
         numero INT NOT NULL,
         bloco INT NOT NULL,
-        status BOOLEAN DEFAULT 1
+        status VARCHAR(100) NOT NULL
         );
-        
+
+
 CREATE TABLE cantina (
         id INT AUTO_INCREMENT PRIMARY KEY,
         lote VARCHAR(50) NOT Null UNIQUE,
@@ -114,19 +115,102 @@ VALUES ('Amanda Fernandez', '31', '48204720528', '4197392582', 'corte no antebra
 
 tabela: convenios
 
-INSERT into convenios (tipo_convenio)
-VALUES ('individual ou familiar');
+INSERT into convenios (tipo_convenio, preco)
+VALUES ('individual ou familiar', '350');
 
-INSERT into convenios (tipo_convenio)
-VALUES ('coletivo empresarial');
+INSERT into convenios (tipo_convenio, preco)
+VALUES ('coletivo empresarial', '380');
 
-INSERT INTO convenios (tipo_convenio)
-VALUES ('coletivo por adesao');
+INSERT INTO convenios (tipo_convenio, preco)
+VALUES ('coletivo por adesao', '480');
 
-INSERT INTO convenios (tipo_convenio)
-VALUES ('ambulatorial');
+INSERT INTO convenios (tipo_convenio, preco)
+VALUES ('ambulatorial', '280');
 
-INSERT INTO convenios (tipo_convenio)
-VALUES ('hospitalar sem obstetricia');
+INSERT INTO convenios (tipo_convenio, preco)
+VALUES ('Odontológico', '80');
+
+tabela: consultorios medicos
+
+INSERT INTO consultórios_medicos (bloco, numero)
+VALUES ('1', '1');
+
+INSERT INTO consultórios_medicos (bloco, numero)
+VALUES ('1', '2');
+
+INSERT INTO consultórios_medicos (bloco, numero)
+VALUES ('1', '4');
+
+INSERT INTO consultórios_medicos (bloco, numero)
+VALUES ('1', '5');
+
+INSERT INTO consultórios_medicos (bloco, numero)
+VALUES ('1', '6');
+
+INSERT INTO consultórios_medicos (bloco, numero)
+VALUES ('1', '7');
+
+INSERT INTO consultórios_medicos (bloco, numero)
+VALUES ('2', '8');
+
+INSERT INTO consultórios_medicos (bloco, numero)
+VALUES ('2', '9');
+
+INSERT INTO consultórios_medicos (bloco, numero)
+VALUES ('2', '10');
+
+INSERT INTO consultórios_medicos (bloco, numero)
+VALUES ('2', '11');
+
+INSERT INTO consultórios_medicos (bloco, numero)
+VALUES ('2', '12');
+
+INSERT INTO consultórios_medicos (bloco, numero)
+VALUES ('2', '13');
+
+INSERT INTO consultórios_medicos (bloco, numero)
+VALUES ('2', '13');
+
+INSERT INTO consultórios_medicos (bloco, numero)
+VALUES ('2', '14');
+
+INSERT INTO consultórios_medicos (bloco, numero)
+VALUES ('3', '15');
+
+INSERT INTO consultórios_medicos (bloco, numero)
+VALUES ('3', '16');
+
+INSERT INTO consultórios_medicos (bloco, numero)
+VALUES ('3', '17');
+
+INSERT INTO consultórios_medicos (bloco, numero)
+VALUES ('3', '18');
+
+INSERT INTO consultórios_medicos (bloco, numero)
+VALUES ('3', '19');
+
+INSERT INTO consultórios_medicos (bloco, numero)
+VALUES ('3', '20');
+
+INSERT INTO consultórios_medicos (bloco, numero)
+VALUES ('3', '21');
+
+tabela quartos
+
+INSERT INTO quartos (numero, bloco, status)
+VALUES ('1', '1', 'ocupado');
+
+INSERT INTO quartos (numero, bloco, status)
+VALUES ('2', '1', 'ocupado');
+
+INSERT INTO quartos (numero, bloco, status)
+VALUES ('3', '1', 'ocupado');
+
+INSERT INTO quartos (numero, bloco, status)
+VALUES ('4', '1', 'ocupado');
+
+
+
+v
 
         
