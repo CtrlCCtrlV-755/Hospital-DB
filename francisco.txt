@@ -13,7 +13,7 @@ INSERT INTO Centro_cirurgico (numero, id_funcionarios, bloco, status) VALUES
 (102, 2, 1, 'Em cirurgia'),
 (103, 3, 3, 'Manutenção');
 
-
+-----------------------------------------------------------------------------
 
 
 CREATE TABLE Expediente_funcionarios (
@@ -35,3 +35,6 @@ INSERT INTO Expediente_funcionarios (cpf_funcionario, entrada, saida) VALUES
 ('12345678901', '08:00:00', '17:00:00'),
 ('98765432109', '12:00:00', '21:00:00'),
 ('45678912301', '07:00:00', '16:00:00');
+
+
+-----------------------------------------------------------------------------
