@@ -19,12 +19,12 @@ CREATE TABLE pronto_socorro(
 
 
 CREATE TABLE estacionamento (
-        id INT AUTO_INCREMENT PRIMARY KEY,
-        vagas VARCHAR(100) NOT NULL UNIQUE,
-        entrada DATETIME NOT NULL,
-        saida DATETIME NOT NULL,
-        Placa VARCHAR(50) NOT NULL UNIQUE
-        );
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    vagas INT NOT NULL UNIQUE,
+    entrada DATETIME NOT NULL,
+    saida DATETIME,
+    placa VARCHAR(10) NOT NULL UNIQUE
+);
 
 	CREATE TABLE convenios(
         id INT AUTO_INCREMENT PRIMARY KEY,
@@ -33,19 +33,18 @@ CREATE TABLE estacionamento (
 
         );
 
- CREATE TABLE produtos_limpeza_e_higiene(
-        id INT AUTO_INCREMENT PRIMARY KEY,
-        quantidade INT NOT NULL,
-        status BOOLEAN DEFAULT 1
-        );
+ CREATE TABLE produtos_limpeza_e_higiene (
+       id INT AUTO_INCREMENT PRIMARY KEY,
+       quantidade INT NOT NULL,
+       condição VARCHAR (100)
+);
 
 
- CREATE TABLE quartos (
-        id INT AUTO_INCREMENT PRIMARY KEY,
-        numero INT NOT NULL,
-        bloco INT NOT NULL,
-        status VARCHAR(100) NOT NULL
-        );
+ CREATE TABLE quartos ( 
+        id INT AUTO_INCREMENT PRIMARY KEY, 
+        numero INT NOT NULL, 
+        bloco INT NOT NULL, 
+        condição VARCHAR(100) NOT NULL );  
 
 
 CREATE TABLE cantina (
