@@ -1,4 +1,43 @@
-CREATE TABLE procedimentos ( id INT AUTO_INCREMENT, nome VARCHAR(100) NOT NULL, FOREIGN KEY (id) REFERENCES pacientes (id), FOREIGN KEY (id) REFERENCES funcionarios (id), numero_sala INT NOT NULL );
+
+
+
+-------------- FUNCIONARIO ------------------------
+
+INSERT INTO funcionario (nome, idade, cpf, telefone,) VALUES
+('João Silva', 25, '123.456.789-01', '(41) 99911-2233', 1),
+('Maria Santos', 32, '234.567.890-12', '(41) 99822-3344', 1),
+('Pedro Oliveira', 28, '345.678.901-23', '(41) 99733-4455', 1),
+('Ana Costa', 41, '456.789.012-34', '(41) 99644-5566', 1),
+('Lucas Ferreira', 22, '567.890.123-45', '(41) 99555-6677', 1),
+('Juliana Almeida', 35, '678.901.234-56', '(41) 99466-7788', 1),
+('Carlos Rodrigues', 29, '789.012.345-67', '(41) 99377-8899', 1),
+('Fernanda Lima', 38, '890.123.456-78', '(41) 99288-9900', 1),
+('Rafael Souza', 26, '901.234.567-89', '(41) 99199-0011', 1),
+('Beatriz Martins', 30, '012.345.678-90', '(41) 99000-1122', 1);
+
+
+
+---------------- PACIENTES ------------------
+
+INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico) VALUES
+('jair pinto', '67', '23167509821', '41 92393276', 'corto o dedão com a faca'),
+('larissa ferreira', '17', '41893563','dor de garganta','2782542821'),
+('mathues sukuna da silva', '16', '735359821', '3786353', 'enxaqueca, dor de garganta, febre'),
+('arthur stark', '17', '678598522', '2867353', 'dor de barriga, diarreia'),
+('João Pedro', 25, '12345678901', '41987654321', 'Gripe'),
+('Mario perreira', 32, '23456789012', '41987654322', 'Diabetes tipo 2'),
+('Carlos Henrique ', 45, '34567890123', '41987654323', 'Hipertensão'),
+('Ana Clara ', 28, '45678901234', '41987654324', 'Enxaqueca'),
+('brian Gabriel', 19, '56789012345', '41987654325', 'Asma'),
+('Juliana Martins, 54, '67890123456', '41987654326', 'Colesterol alto');
+
+
+
+
+CREATE TABLE procedimentos ( id INT AUTO_INCREMENT,
+nome VARCHAR(100) NOT NULL,
+FOREIGN KEY (id) REFERENCES pacientes (id),
+ FOREIGN KEY (id) REFERENCES funcionarios (id), numero_sala INT NOT NULL );
 
 
 CREATE TABLE ambulancias (
@@ -23,17 +62,6 @@ INSERT INTO ambulancias (nome, placa_veiculo)
 ('ambulancia_10', '982653');
 
 
-
----------------- PACIENTES ------------------
-
-INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico) VALUES
-('jair pinto', '67', '23167509821', '41 92393276', 'corto o dedão com a faca');
-('jair pinto', '67', '23167509821', '41 92393276', 'corto o dedão com a faca');
-('larissa ferreira', '17', '41893563','dor de garganta','2782542821');
-('mathues sukuna da silva', '16', '735359821', '3786353', 'enxaqueca, dor de garganta, febre');
-('arthur stark', '17', '678598522', '2867353', 'dor de barriga, diarreia');
-
-
 ----------- ESTOQUE DE ALIMENTOS --------------------------------
 
 INSERT INTO estoque_alimentos (quantidade, status, data_validade) VALUES
@@ -47,3 +75,17 @@ INSERT INTO estoque_alimentos (quantidade, status, data_validade) VALUES
 (20, 'Baixo estoque', '2027-01-30'),
 (60, 'Disponível', '2027-05-12'),
 (10, 'Crítico', '2026-12-25');
+
+-------------- PRONTO SOCORRO ---------------------------------------
+
+INSERT INTO pronto_socorro (id, nome, telefone, localizacao) VALUES
+(1, 'Pronto Socorro Central', '(41) 99911-2233', 'Centro, Curitiba - PR'),
+(2, 'Pronto Socorro Municipal', '(41) 99822-3344', 'Batel, Curitiba - PR'),
+(3, 'Pronto Socorro Santa Maria', '(41) 99733-4455', 'Água Verde, Curitiba - PR'),
+(4, 'Pronto Socorro Vida Nova', '(41) 99644-5566', 'Portão, Curitiba - PR'),
+(5, 'Pronto Socorro São Lucas', '(41) 99555-6677', 'Boqueirão, Curitiba - PR'),
+(6, 'Pronto Socorro Esperança', '(41) 99466-7788', 'Pinheirinho, Curitiba - PR'),
+(7, 'Pronto Socorro Bom Jesus', '(41) 99377-8899', 'Santa Felicidade, Curitiba - PR'),
+(8, 'Pronto Socorro Saúde Total', '(41) 99288-9900', 'Cajuru, Curitiba - PR'),
+(9, 'Pronto Socorro Nossa Senhora', '(41) 99199-0011', 'Sítio Cercado, Curitiba - PR'),
+(10, 'Pronto Socorro Vida e Saúde', '(41) 99000-1122', 'Centro Cívico, Curitiba - PR');
