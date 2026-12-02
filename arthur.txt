@@ -9,15 +9,14 @@
         diagnostico VARCHAR(1000) NOT NULL
         );
 
-CREATE TABLE pronto_socorro(
-        id INT AUTO_INCREMENT PRIMARY KEY,
-        nome VARCHAR(100) NOT NULL,
-        telefone VARCHAR(10) NOT NULL UNIQUE,
-        localização VARCHAR(100) NOT NULL
-        ); 
 
 
-
+CREATE TABLE pronto_socorro ( 
+        id INT AUTO_INCREMENT PRIMARY KEY, 
+        nome VARCHAR(100) NOT NULL, 
+        telefone VARCHAR(15) NOT NULL UNIQUE, 
+        localizacao VARCHAR(100) NOT NULL 
+        );
 
 
 CREATE TABLE estacionamento (
@@ -28,12 +27,12 @@ CREATE TABLE estacionamento (
     placa VARCHAR(10) NOT NULL UNIQUE
 );
 
-	CREATE TABLE convenios(
-        id INT AUTO_INCREMENT PRIMARY KEY,
-        tipo_convenio VARCHAR(100),
-        preco decimal (10,2) NOT NULL
+CREATE TABLE convenios ( 
+        id INT AUTO_INCREMENT PRIMARY KEY, 
+        tipo_convenio VARCHAR(100), 
+        preco DECIMAL(10, 2) NOT NULL 
+        );  
 
-        );
 
  CREATE TABLE produtos_limpeza_e_higiene (
        id INT AUTO_INCREMENT PRIMARY KEY,
@@ -46,7 +45,8 @@ CREATE TABLE estacionamento (
         id INT AUTO_INCREMENT PRIMARY KEY, 
         numero INT NOT NULL, 
         bloco INT NOT NULL, 
-        condição VARCHAR(100) NOT NULL );  
+        condição VARCHAR(100) NOT NULL 
+        );  
 
 
 CREATE TABLE cantina (
@@ -62,9 +62,9 @@ CREATE TABLE sala_emergencia (
         bloco INT NOT NULL, 
         status BOOLEAN DEFAULT 1 NOT NULL, 
         funcionario_id INT NOT NULL, 
-        FOREIGN KEY (funcionario_id) 
-        REFERENCES funcionarios(id) 
-    );   
+        FOREIGN KEY (funcionario_id) REFERENCES funcionarios(id) 
+        );   
+
 
 
 
