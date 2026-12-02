@@ -9,60 +9,67 @@
         diagnostico VARCHAR(1000) NOT NULL
         );
 
-CREATE TABLE pronto_socorro(
-        id INT AUTO_INCREMENT PRIMARY KEY,
-        nome VARCHAR(100) NOT NULL,
-        telefone VARCHAR(10) NOT NULL UNIQUE,
-        localização VARCHAR(100) NOT NULL
-        ); 
 
+
+CREATE TABLE pronto_socorro ( 
+        id INT AUTO_INCREMENT PRIMARY KEY, 
+        nome VARCHAR(100) NOT NULL, 
+        telefone VARCHAR(15) NOT NULL UNIQUE, 
+        localizacao VARCHAR(100) NOT NULL 
+        );
 
 
 CREATE TABLE estacionamento (
-        id INT AUTO_INCREMENT PRIMARY KEY,
-        vagas VARCHAR(100) NOT NULL UNIQUE,
-        entrada DATETIME NOT NULL,
-        saida DATETIME NOT NULL,
-        Placa VARCHAR(50) NOT NULL UNIQUE
-        );
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    vagas INT NOT NULL UNIQUE,
+    entrada DATETIME NOT NULL,
+    saida DATETIME,
+    placa VARCHAR(10) NOT NULL UNIQUE
+);
 
-	CREATE TABLE convenios(
-        id INT AUTO_INCREMENT PRIMARY KEY,
-        tipo_convenio VARCHAR(100),
-        preco decimal (10,2) NOT NULL
-
-        );
-
- CREATE TABLE produtos_limpeza_e_higiene(
-        id INT AUTO_INCREMENT PRIMARY KEY,
-        quantidade INT NOT NULL,
-        status BOOLEAN DEFAULT 1
-        );
+CREATE TABLE convenios ( 
+        id INT AUTO_INCREMENT PRIMARY KEY, 
+        tipo_convenio VARCHAR(100), 
+        preco DECIMAL(10, 2) NOT NULL 
+        );  
 
 
- CREATE TABLE quartos (
-        id INT AUTO_INCREMENT PRIMARY KEY,
-        numero INT NOT NULL,
-        bloco INT NOT NULL,
-        status VARCHAR(100) NOT NULL
-        );
+ CREATE TABLE produtos_limpeza_e_higiene (
+       id INT AUTO_INCREMENT PRIMARY KEY,
+       quantidade INT NOT NULL,
+       condição VARCHAR (100)
+);
 
 
-CREATE TABLE cantina (
-        id INT AUTO_INCREMENT PRIMARY KEY,
-        lote VARCHAR(50) NOT Null UNIQUE,
-        FOREIGN KEY (id) REFERENCES estoque_alimentos(id),
-        FOREIGN KEY (id) REFERENCES funcionarios(id)
-        );
+ CREATE TABLE quartos ( 
+        id INT AUTO_INCREMENT PRIMARY KEY, 
+        numero INT NOT NULL, 
+        bloco INT NOT NULL, 
+        condição VARCHAR(100) NOT NULL 
+        );  
 
-CREATE TABLE camara_mortuaria (
-        id INT AUTO_INCREMENT PRIMARY KEY,
-        FOREIGN KEY (id) REFERENCES pacientes(id),
-        numero_gaveta INT NOT NULL UNIQUE,
-        FOREIGN KEY (id) REFERENCES funcionarios(id),
-        data_entrada DATETIME NOT NULL,
-        data_saida DATETIME NOT NULL
-        );
+
+CREATE TABLE cantina ( 
+        id INT AUTO_INCREMENT PRIMARY KEY, 
+        lote VARCHAR(50) NOT NULL UNIQUE, 
+        estoque_alimento_id INT NOT NULL, 
+        funcionario_id INT NOT NULL, 
+        FOREIGN KEY (estoque_alimento_id) REFERENCES estoque_alimentos(id), 
+        FOREIGN KEY (funcionario_id) REFERENCES funcionarios(id)  
+);
+
+
+CREATE TABLE sala_emergencia ( 
+        id INT AUTO_INCREMENT PRIMARY KEY, 
+        numero INT NOT NULL, 
+        bloco INT NOT NULL, 
+        status BOOLEAN DEFAULT 1 NOT NULL, 
+        funcionario_id INT NOT NULL, 
+        FOREIGN KEY (funcionario_id) REFERENCES funcionarios(id) 
+        );   
+
+
+
 
 CREATE TABLE maternidade (
         id INT AUTO_INCREMENT PRIMARY KEY,
@@ -211,6 +218,5 @@ VALUES ('4', '1', 'ocupado');
 
 
 
-v
 
         
