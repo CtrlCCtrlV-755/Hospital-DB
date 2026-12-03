@@ -56,7 +56,7 @@ CREATE TABLE cantina (
         funcionario_id INT NOT NULL, 
         FOREIGN KEY (estoque_alimento_id) REFERENCES estoque_alimentos(id), 
         FOREIGN KEY (funcionario_id) REFERENCES funcionarios(id)  
-);
+);      
 
 
 CREATE TABLE sala_emergencia ( 
