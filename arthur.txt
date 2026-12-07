@@ -104,20 +104,25 @@ VALUES ('Ricardo Santos', '31', '37326485213', '4137247153');
 
 tabela: pacientes
 
-INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico)
-VALUES ('João Alberto', '45', '34948273527', '4192037194', 'gripe comun');
+INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico) VALUES
+-- 10 pacientes na maternidade
+('Ana Beatriz Lima', 28, '11122233301', '41991011001', 'Maternidade - Pré-natal / Parto normal'),
+('Camila Rocha Souza', 32, '11122233302', '41991011002', 'Maternidade - Pós-parto imediato'),
+('Fernanda Alves Costa', 24, '11122233303', '41991011003', 'Maternidade - Trabalho de parto ativo'),
+('Juliana Mendes Silva', 35, '11122233304', '41991011004', 'Maternidade - Cesárea programada'),
+('Larissa Oliveira Santos', 21, '11122233305', '41991011005', 'Maternidade - Observação obstétrica'),
+('Mariana Ferreira Dias', 29, '11122233306', '41991011006', 'Maternidade - Recuperação pós-parto'),
+('Patrícia Gomes Pereira', 30, '11122233307', '41991011007', 'Maternidade - Gestação de alto risco / Maternidade'),
+('Renata Carvalho Martins', 27, '11122233308', '41991011008', 'Maternidade - Parto normal'),
+('Tatiane Ribeiro Araujo', 34, '11122233309', '41991011009', 'Maternidade - Pós-parto e amamentação'),
+('Vanessa Cardoso Barros', 26, '11122233310', '41991011010', 'Maternidade - Internação obstétrica'),
 
-INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico)
-VALUES ('Walter White', '52', '26375135152', '4195372937', 'cancer no pulmão, estágio 2')
-
-INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico)
-VALUES ('José da Silva', '34', '38319371382', '4138918379', 'infecção bacteriana');
-
-INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico)
-VALUES ('Marcos dos Santos', '29', '21910271037', '4183208292', 'alergia a picada de inseto');
-
-INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico)
-VALUES ('Amanda Fernandez', '31', '48204720528', '4197392582', 'corte no antebraço');
+-- 5 pacientes por problemas de saúde gerais
+('Carlos Eduardo Nunes', 46, '22233344411', '41992022001', 'Hipertensão arterial descompensada'),
+('Helena Cristina Moura', 63, '22233344412', '41992022002', 'Pneumonia bacteriana'),
+('Lucas Gabriel Teixeira', 19, '22233344413', '41992022003', 'Apendicite aguda'),
+('Marcos Vinicius Pinto', 54, '22233344414', '41992022004', 'Diabetes mellitus tipo 2 descompensado'),
+('Sandra Regina Cavalcanti', 71, '22233344415', '41992022005', 'Infecção do trato urinário');
 
 
 tabela: convenios
