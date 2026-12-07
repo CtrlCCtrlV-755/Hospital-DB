@@ -39,27 +39,15 @@ nome VARCHAR(100) NOT NULL,
 FOREIGN KEY (id) REFERENCES pacientes (id),
  FOREIGN KEY (id) REFERENCES funcionarios (id), numero_sala INT NOT NULL );
 
-
 CREATE TABLE ambulancias (
-id INT AUTO_INCREMENT,
+    id INT PRIMARY KEY AUTO_INCREMENT,
     nome VARCHAR(100) NOT NULL,
-    FOREIGN KEY (id) REFERENCES funcionarios(id),
+    funcionarios_id INT,
+    FOREIGN KEY (funcionarios_id) REFERENCES funcionarios(id),
     placa_veiculo INT NOT NULL
 );
 
------------ AMBULANCIA -------------------------
 
-INSERT INTO ambulancias (nome, placa_veiculo)
-('ambulancia_01', '735636');
-('ambulancia_02', '938365');
-('ambulancia_03', '93763');
-('ambulancia_04', '635343');
-('ambulancia_05', '892625);
-('ambulancia_06', '9272863');
-('ambulancia_07', '93735');
-('ambulancia_08', '466737');
-('ambulancia_09', '19853');
-('ambulancia_10', '982653');
 
 
 ----------- ESTOQUE DE ALIMENTOS --------------------------------
@@ -177,3 +165,20 @@ VALUES
 (8, '2026-12-02 09:00:00', '2026-12-02 12:00:00', 'BCD8E90'),
 (9, '2026-12-02 09:30:00', '2026-12-02 12:30:00', 'FGH9I12'),
 (10, '2026-12-02 10:00:00', '2026-12-02 13:00:00', 'JKL0M34');
+
+
+-------------------- ESTOQUE REMEDIOS ----------------------------------------------------------------------
+
+INSERT INTO estoque_remedios
+(quantidade, condicao)
+VALUES
+(150, 'Disponível'),
+(200, 'Disponível'),
+(75, 'Estoque baixo'),
+(300, 'Disponível'),
+(120, 'Disponível'),
+(50, 'Estoque baixo'),
+(250, 'Disponível'),
+(90, 'Estoque baixo'),
+(180, 'Disponível'),
+(0, 'Indisponível');
