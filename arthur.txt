@@ -140,5 +140,24 @@ CREATE TABLE maternidade (
 
 
 
+INSERT INTO registro_consulta (registro, bloco, paciente_id, funcionario_id, sala_emergencia_id) 
+VALUES 
+    ('Gestante Ana Beatriz Lima admitida para avaliação de pré-natal e preparo para parto normal. Batimentos cardiofetais normais, pressão arterial estável e sem sinais de sofrimento fetal.', 1, 11, 11, 1),
+    ('Puérpera Camila Rocha Souza em acompanhamento de pós-parto imediato. Sinais vitais estáveis, sangramento dentro do esperado e involução uterina adequada.', 1, 12, 12, 2),
+    ('Paciente Fernanda Alves Costa admitida em trabalho de parto ativo com contrações regulares e dilatação evoluindo progressivamente. Encaminhada à sala de pré-parto.', 1, 13, 13, 3),
+    ('Admissão de Juliana Mendes Silva para realização de cesárea programada. Exames pré-operatórios conferidos, jejum confirmado e acesso venoso periférico puncionado.', 1, 14, 14, 4),
+    ('Gestante Larissa Oliveira Santos mantida em observação obstétrica para monitoramento contínuo de pressão arterial, dinâmica uterina e bem-estar fetal.', 2, 15, 15, 5),
+    ('Paciente Mariana Ferreira Dias em recuperação pós-parto sem intercorrências clínicas. Orientada sobre analgesia, mobilização precoce e cuidados com a ferida operatória.', 2, 16, 16, 6),
+    ('Acompanhamento intensivo de gestação de alto risco da paciente Patrícia Gomes Pereira. Realizada cardiotocografia basal e ajuste de medicação anti-hipertensiva.', 2, 17, 17, 7),
+    ('Parto normal da paciente Renata Carvalho Martins realizado sem complicações. Mãe e recém-nascido estáveis, em contato pele a pele e com boa vitalidade.', 2, 18, 18, 8),
+    ('Atendimento de pós-parto de Tatiane Ribeiro Araujo com foco em suporte clínico, avaliação mamária e orientação prática para pega correta na amamentação.', 3, 19, 19, 9),
+    ('Internação obstétrica de Vanessa Cardoso Barros para controle clínico materno-fetal rigoroso, hidratação e repouso assistido pela equipe de enfermagem.', 3, 20, 20, 10),
+    ('Paciente Carlos Eduardo Nunes deu entrada com crise de hipertensão arterial descompensada (PA 190x110 mmHg) e cefaleia. Medicado via oral e mantido em monitorização.', 1, 21, 11, 1),
+    ('Quadro de pneumonia bacteriana na paciente Helena Cristina Moura, com febre persistente, tosse produtiva e dispneia. Iniciada antibioticoterapia venosa e oxigenoterapia.', 1, 22, 12, 2),
+    ('Paciente Lucas Gabriel Teixeira apresenta dor intensa em fossa ilíaca direita e sinal de Blumberg positivo, compatível com apendicite aguda. Solicitado ultrassom e avaliação cirúrgica.', 2, 23, 15, 5),
+    ('Paciente Marcos Vinicius Pinto com diabetes mellitus tipo 2 descompensado e hiperglicemia capilar acentuada. Iniciada hidratação venosa vigorosa e protocolo de insulinoterapia.', 2, 24, 17, 7),
+    ('Infecção do trato urinário na paciente Sandra Regina Cavalcanti, com queixa de disúria, polaciúria e febre. Coletada urocultura e administrado antibiótico intravenoso.', 3, 25, 20, 10);
+
+
 
         
