@@ -41,17 +41,37 @@ CREATE TABLE convenios (
 );
 
 
-INSERT INTO produtos_limpeza_e_higiene (quantidade, condição) VALUES
-(50, 'Bom'),
-(120, 'Novo'),
-(15, 'Perto do vencimento'),
-(80, 'Bom'),
-(5, 'Estoque baixo'),
-(200, 'Novo'),
-(30, 'Bom'),
-(10, 'Danificado'),
-(95, 'Novo'),
-(40, 'Bom');
+INSERT INTO produtos_limpeza_e_higiene (quantidade, condição)
+VALUES (50, 'Bom'),
+
+
+INSERT INTO produtos_limpeza_e_higiene (quantidade, condição)
+VALUES (120, 'Novo'),
+
+INSERT INTO produtos_limpeza_e_higiene (quantidade, condição)
+VALUES (15, 'Perto do vencimento'),
+
+
+INSERT INTO produtos_limpeza_e_higiene (quantidade, condição)
+VALUES (80, 'Bom'),
+
+INSERT INTO produtos_limpeza_e_higiene (quantidade, condição)
+VALUES (5, 'Estoque baixo'),
+
+INSERT INTO produtos_limpeza_e_higiene (quantidade, condição)
+VALUES (200, 'Novo'),
+
+INSERT INTO produtos_limpeza_e_higiene (quantidade, condição)
+VALUES (30, 'Bom'),
+
+INSERT INTO produtos_limpeza_e_higiene (quantidade, condição)
+VALUES (10, 'Danificado'),
+
+INSERT INTO produtos_limpeza_e_higiene (quantidade, condição)
+VALUES (95, 'Novo'),
+
+INSERT INTO produtos_limpeza_e_higiene (quantidade, condição)
+VALUES (40, 'Bom');
 
 
  CREATE TABLE quartos ( 
@@ -104,23 +124,41 @@ CREATE TABLE sala_emergencia (
         id INT AUTO_INCREMENT PRIMARY KEY, 
         numero INT NOT NULL, 
         bloco INT NOT NULL, 
-        status BOOLEAN DEFAULT 1 NOT NULL, 
+        condicao BOOLEAN DEFAULT 1 NOT NULL, 
         funcionario_id INT NOT NULL, 
         FOREIGN KEY (funcionario_id) REFERENCES funcionarios(id) 
         );   
 
 
-INSERT INTO sala_emergencia (numero, bloco, status, funcionario_id) VALUES
-(1, 1, 1, 11), -- Carlos Silva
-(2, 1, 1, 12), -- Ana Souza
-(3, 1, 0, 13), -- Mariana Oliveira
-(4, 1, 1, 14), -- João Pedro Santos
-(5, 2, 1, 15), -- Beatriz Lima
-(6, 2, 0, 16), -- Lucas Almeida
-(7, 2, 1, 17), -- Fernanda Costa
-(8, 2, 1, 18), -- Gabriel Martins
-(9, 3, 0, 19), -- Juliana Ribeiro
-(10, 3, 1, 20); -- Rafael Rocha
+INSERT INTO sala_emergencia (numero, bloco, status, funcionario_id) 
+VALUES (1, 1, 1, 11),
+
+INSERT INTO sala_emergencia (numero, bloco, status, funcionario_id)
+VALUES (2, 1, 1, 12),
+
+INSERT INTO sala_emergencia (numero, bloco, status, funcionario_id) 
+VALUES (3, 1, 0, 13), 
+
+INSERT INTO sala_emergencia (numero, bloco, status, funcionario_id) 
+VALUES (4, 1, 1, 14), 
+
+INSERT INTO sala_emergencia (numero, bloco, status, funcionario_id) 
+VALUES (5, 2, 1, 15), 
+
+INSERT INTO sala_emergencia (numero, bloco, status, funcionario_id) 
+VALUES (6, 2, 0, 16),
+
+INSERT INTO sala_emergencia (numero, bloco, status, funcionario_id) 
+VALUES (7, 2, 1, 17), 
+
+INSERT INTO sala_emergencia (numero, bloco, status, funcionario_id) 
+VALUES (8, 2, 1, 18), 
+
+INSERT INTO sala_emergencia (numero, bloco, status, funcionario_id) 
+VALUES (9, 3, 0, 19), 
+
+INSERT INTO sala_emergencia (numero, bloco, status, funcionario_id) 
+VALUES (10, 3, 1, 20); 
 
 
 
@@ -189,3 +227,20 @@ VALUES ('Infecção do trato urinário na paciente Sandra Regina Cavalcanti, com
 
 
         
+INSERT INTO sala_raio_x (numero, bloco, paciente_id, funcionario_id) 
+VALUES 
+    (101, 1, 11, 11),
+    (102, 1, 12, 12),
+    (103, 1, 13, 13),
+    (104, 1, 14, 14),
+    (105, 1, 21, 15),
+    (201, 2, 15, 16),
+    (202, 2, 16, 17),
+    (203, 2, 17, 18),
+    (204, 2, 18, 19),
+    (205, 2, 22, 20),
+    (301, 3, 19, 11),
+    (302, 3, 20, 12),
+    (303, 3, 23, 13),
+    (304, 3, 24, 14),
+    (305, 3, 25, 15);
