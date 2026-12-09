@@ -159,3 +159,26 @@ CREATE TABLE funcionario_especialidade (
     FOREIGN KEY (funcionario_id) REFERENCES funcionarios(id),
     FOREIGN KEY (especialidade_id) REFERENCES especialidades(id)
 );
+INSERT INTO especialidades (nome) VALUES
+('Camara mortuaria'),
+('Farmacia'),
+('Obstetrícia e Ginecologia'),
+('Cardiologia'),
+('Ortopedia'),
+('Cirurgia Geral'),
+('Enfermagem'),
+('Radiologia'),
+('Estoque'),
+('Odontologista');
+
+INSERT INTO funcionario_especialidade(funcionarios_id,especialidade_id) VALUES 
+(11,3),
+(13,2),
+(15,4),
+(16,5),
+(17,1),
+(18,8),
+(19,9),
+(20,6),
+(12,10),
+(14,7);
