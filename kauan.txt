@@ -40,19 +40,6 @@ CREATE TABLE consultorios_medicos (
     FOREIGN KEY (funcionario_id) REFERENCES funcionarios(id)
 );
 
-INSERT INTO consultorios_medicos (bloco, numero, funcionario_id) VALUES
-(1, 101, 11), -- Carlos Silva
-(1, 102, 12), -- Ana Souza
-(1, 103, 13), -- Mariana Oliveira
-(1, 104, 14), -- João Pedro Santos
-(2, 201, 15), -- Beatriz Lima
-(2, 202, 16), -- Lucas Almeida
-(2, 203, 17), -- Fernanda Costa
-(2, 204, 18), -- Gabriel Martins
-(3, 301, 19), -- Juliana Ribeiro
-(3, 302, 20); -- Rafael Rocha
-
-
 
 CREATE TABLE farmacia (
     id INT AUTO_INCREMENT PRIMARY KEY,
