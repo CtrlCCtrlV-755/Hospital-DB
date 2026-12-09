@@ -1,4 +1,4 @@
-	TABELAS:
+-----------------------------------TABELAS---------------------------------------------------------------------
     
     CREATE TABLE pacientes(
         id INT AUTO_INCREMENT PRIMARY KEY,
@@ -34,11 +34,92 @@ CREATE TABLE convenios (
         );  
 
 
+
  CREATE TABLE produtos_limpeza_e_higiene (
        id INT AUTO_INCREMENT PRIMARY KEY,
        quantidade INT NOT NULL,
        condição VARCHAR (100)
 );
+
+
+
+
+
+ CREATE TABLE quartos ( 
+        id INT AUTO_INCREMENT PRIMARY KEY, 
+        numero INT NOT NULL, 
+        bloco INT NOT NULL, 
+        condição VARCHAR(100) NOT NULL 
+        );  
+
+
+CREATE TABLE cantina ( 
+        id INT AUTO_INCREMENT PRIMARY KEY, 
+        lote VARCHAR(50) NOT NULL UNIQUE, 
+        estoque_alimento_id INT NOT NULL, 
+        funcionario_id INT NOT NULL, 
+        FOREIGN KEY (estoque_alimento_id) REFERENCES estoque_alimentos(id), 
+        FOREIGN KEY (funcionario_id) REFERENCES funcionarios(id)  
+);
+
+CREATE TABLE sala_emergencia ( 
+        id INT AUTO_INCREMENT PRIMARY KEY, 
+        numero INT NOT NULL, 
+        bloco INT NOT NULL, 
+        condicao BOOLEAN DEFAULT 1 NOT NULL, 
+        funcionario_id INT NOT NULL, 
+        FOREIGN KEY (funcionario_id) REFERENCES funcionarios(id) 
+        );   
+
+        CREATE TABLE maternidade (
+        id INT AUTO_INCREMENT PRIMARY KEY,
+        pacientes_id INT,
+    funcionarios_id INT,
+    FOREIGN KEY (pacientes_id) REFERENCES pacientes(id),
+        FOREIGN KEY (funcionarios_id) REFERENCES funcionarios(id),
+        data_hora_parto DATETIME NOT NULL,
+        tipo_parto VARCHAR(50) NOT NULL,
+        semanas_gestacao INT NOT NULL
+        );
+
+---------------------------------------------------------------------------------------------------
+
+
+
+
+-------------------------CADASTRO DE INFORMAÇÕES----------------------------------------------------
+
+
+
+INSERT INTO quartos (numero, bloco, condição) 
+VALUES (101, 1, 'Disponível'),
+
+INSERT INTO quartos (numero, bloco, condição) 
+VALUES (102, 1, 'Ocupado'),
+
+INSERT INTO quartos (numero, bloco, condição) 
+VALUES (103, 1, 'Em limpeza'),
+
+INSERT INTO quartos (numero, bloco, condição) 
+VALUES (104, 1, 'Disponível'),
+
+INSERT INTO quartos (numero, bloco, condição) 
+VALUES (201, 2, 'Ocupado'),
+
+INSERT INTO quartos (numero, bloco, condição) 
+VALUES (202, 2, 'Manutenção'),
+
+INSERT INTO quartos (numero, bloco, condição) 
+VALUES (203, 2, 'Disponível'),
+
+INSERT INTO quartos (numero, bloco, condição) 
+VALUES (204, 2, 'Ocupado'),
+
+INSERT INTO quartos (numero, bloco, condição) 
+VALUES (301, 3, 'Em limpeza'),
+
+INSERT INTO quartos (numero, bloco, condição) 
+VALUES (302, 3, 'Disponível');
 
 
 INSERT INTO produtos_limpeza_e_higiene (quantidade, condição)
@@ -74,96 +155,37 @@ INSERT INTO produtos_limpeza_e_higiene (quantidade, condição)
 VALUES (40, 'Bom');
 
 
- CREATE TABLE quartos ( 
-        id INT AUTO_INCREMENT PRIMARY KEY, 
-        numero INT NOT NULL, 
-        bloco INT NOT NULL, 
-        condição VARCHAR(100) NOT NULL 
-        );  
-
-
-
-INSERT INTO quartos (numero, bloco, condição) 
-VALUES (101, 1, 'Disponível'),
-
-INSERT INTO quartos (numero, bloco, condição) 
-VALUES (102, 1, 'Ocupado'),
-
-INSERT INTO quartos (numero, bloco, condição) 
-VALUES (103, 1, 'Em limpeza'),
-
-INSERT INTO quartos (numero, bloco, condição) 
-VALUES (104, 1, 'Disponível'),
-
-INSERT INTO quartos (numero, bloco, condição) 
-VALUES (201, 2, 'Ocupado'),
-
-INSERT INTO quartos (numero, bloco, condição) 
-VALUES (202, 2, 'Manutenção'),
-
-INSERT INTO quartos (numero, bloco, condição) 
-VALUES (203, 2, 'Disponível'),
-
-INSERT INTO quartos (numero, bloco, condição) 
-VALUES (204, 2, 'Ocupado'),
-
-INSERT INTO quartos (numero, bloco, condição) 
-VALUES (301, 3, 'Em limpeza'),
-
-INSERT INTO quartos (numero, bloco, condição) 
-VALUES (302, 3, 'Disponível');
-
-
-CREATE TABLE cantina ( 
-        id INT AUTO_INCREMENT PRIMARY KEY, 
-        lote VARCHAR(50) NOT NULL UNIQUE, 
-        estoque_alimento_id INT NOT NULL, 
-        funcionario_id INT NOT NULL, 
-        FOREIGN KEY (estoque_alimento_id) REFERENCES estoque_alimentos(id), 
-        FOREIGN KEY (funcionario_id) REFERENCES funcionarios(id)  
-);
-
-
+INSERT INTO cantina (lote, estoque_alimento_id, funcionario_id) 
+VALUES ('LOTE011', 1, 11);
 
 INSERT INTO cantina (lote, estoque_alimento_id, funcionario_id) 
-VALUES ('LT-2026-001', 1, 11),
+VALUES ('LOTE012', 2, 12);
 
 INSERT INTO cantina (lote, estoque_alimento_id, funcionario_id) 
-VALUES ('LT-2026-002', 2, 12),
+VALUES ('LOTE013', 3, 13); 
 
 INSERT INTO cantina (lote, estoque_alimento_id, funcionario_id) 
-VALUES ('LT-2026-003', 3, 13), 
+VALUES ('LOTE014', 4, 14); 
 
 INSERT INTO cantina (lote, estoque_alimento_id, funcionario_id) 
-VALUES ('LT-2026-004', 4, 14), 
+VALUES ('LOTE015', 5, 15); 
 
 INSERT INTO cantina (lote, estoque_alimento_id, funcionario_id) 
-VALUES ('LT-2026-005', 5, 15), 
+VALUES ('LOTE016', 6, 16); 
 
 INSERT INTO cantina (lote, estoque_alimento_id, funcionario_id) 
-VALUES ('LT-2026-006', 6, 16), 
+VALUES ('LOTE017', 7, 17); 
 
 INSERT INTO cantina (lote, estoque_alimento_id, funcionario_id) 
-VALUES ('LT-2026-007', 7, 17), 
+VALUES ('LOTE018', 8, 18);
 
 INSERT INTO cantina (lote, estoque_alimento_id, funcionario_id) 
-VALUES ('LT-2026-008', 8, 18), 
+VALUES ('LOTE019', 9, 19);
 
 INSERT INTO cantina (lote, estoque_alimento_id, funcionario_id) 
-VALUES ('LT-2026-009', 9, 19), 
-
-INSERT INTO cantina (lote, estoque_alimento_id, funcionario_id) 
-VALUES ('LT-2026-010', 10, 20); 
+VALUES ('LOTE020', 10, 20); 
 
 
-CREATE TABLE sala_emergencia ( 
-        id INT AUTO_INCREMENT PRIMARY KEY, 
-        numero INT NOT NULL, 
-        bloco INT NOT NULL, 
-        condicao BOOLEAN DEFAULT 1 NOT NULL, 
-        funcionario_id INT NOT NULL, 
-        FOREIGN KEY (funcionario_id) REFERENCES funcionarios(id) 
-        );   
 
 
 INSERT INTO sala_emergencia (numero, bloco, status, funcionario_id) 
@@ -198,19 +220,6 @@ VALUES (10, 3, 1, 20);
 
 
 
-
-CREATE TABLE maternidade (
-        id INT AUTO_INCREMENT PRIMARY KEY,
-        FOREIGN KEY (id) REFERENCES pacientes(id),
-        FOREIGN KEY (id) REFERENCES funcionarios(id),
-        data_hora_parto DATETIME NOT NULL,
-        tipo_parto VARCHAR(50) NOT NULL,
-        semanas_gestacao INT NOT NULL
-        );
-
-        CADASTRO DE INFORMAÇÕES
-
-        tabela: funcionarios
 
 
 
@@ -347,9 +356,6 @@ VALUES ('Motocicleta - Diária', 15.00);
 
 
 
-
-
-
 INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico) 
 VALUES ('Rodrigo César Azevedo', 39, '33344455516', '41993033001', 'Fratura de rádio distal (punho esquerdo)');
 
@@ -433,3 +439,5 @@ VALUES (3, 305, 11);
 
 INSERT INTO consultorios_medicos (bloco, numero, funcionario_id) 
 VALUES (3, 306, 12);
+
+------------------------------------------------------------------------------------------------------
