@@ -311,3 +311,125 @@ VALUES  (304, 3, 24, 14),
 
 INSERT INTO sala_raio_x (numero, bloco, paciente_id, funcionario_id) 
 VALUES   (305, 3, 25, 15);
+
+
+
+INSERT INTO convenios (tipo_convenio, preco) 
+VALUES ('Isento / Funcionário', 0.00);
+   
+INSERT INTO convenios (tipo_convenio, preco) 
+VALUES ('Pernoite', 25.00);
+
+INSERT INTO convenios (tipo_convenio, preco) 
+VALUES ('Semanal', 70.00);
+    
+INSERT INTO convenios (tipo_convenio, preco) 
+VALUES ('Quinzenal', 110.00);
+    
+INSERT INTO convenios (tipo_convenio, preco) 
+VALUES ('Trimestral', 400.00);
+ 
+INSERT INTO convenios (tipo_convenio, preco) 
+VALUES ('Anual', 1450.00);
+  
+INSERT INTO convenios (tipo_convenio, preco) 
+VALUES ('Convênio Paciente / Acompanhante', 18.00);
+
+INSERT INTO convenios (tipo_convenio, preco) 
+VALUES ('Convênio Médico / Corpo Clínico', 90.00);
+    
+INSERT INTO convenios (tipo_convenio, preco) 
+VALUES ('Motocicleta - Mensal', 80.00);
+    
+INSERT INTO convenios (tipo_convenio, preco) 
+VALUES ('Motocicleta - Diária', 15.00);
+
+
+
+
+
+
+
+INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico) 
+VALUES ('Rodrigo César Azevedo', 39, '33344455516', '41993033001', 'Fratura de rádio distal (punho esquerdo)');
+
+INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico) 
+VALUES ('Beatriz Helena Nogueira', 25, '33344455517', '41993033002', 'Crise asmática moderada');
+
+INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico) 
+VALUES ('Antônio Carlos Machado', 68, '33344455518', '41993033003', 'Infarto agudo do miocárdio - Observação');
+
+INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico) 
+VALUES ('Isabela Cristina Duarte', 31, '33344455519', '41993033004', 'Cólica renal por nefrolitíase');
+
+INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico) 
+VALUES ('Felipe Augusto Monteiro', 22, '33344455520', '41993033005', 'Entorse grave de tornozelo direito');
+
+INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico) 
+VALUES ('Cláudia Regina Vasconcelos', 57, '33344455521', '41993033006', 'Colecistite aguda');
+
+INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico) 
+VALUES ('Thiago Henrique Moreira', 33, '33344455522', '41993033007', 'Dengue com sinais de alarme');
+
+INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico) 
+VALUES ('Sônia Maria Tavares', 76, '33344455523', '41993033008', 'Acidente vascular cerebral isquêmico');
+
+INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico) 
+VALUES ('Rafael Henrique Correia', 41, '33344455524', '41993033009', 'Gastrite aguda / Hemorragia digestiva alta');
+
+INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico) 
+VALUES ('Daniela Oliveira Farias', 29, '33344455525', '41993033010', 'Maternidade - Pré-eclâmpsia leve');
+
+INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico) 
+VALUES ('Lúcia Helena Borges', 36, '33344455526', '41993033011', 'Maternidade - Puerpério pós-cesárea');
+
+INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico) 
+VALUES ('Gustavo Henrique Lopes', 14, '33344455527', '41993033012', 'Pediatria - Gastroenterite aguda e desidratação');
+
+INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico) 
+VALUES ('Valentina Sousa Mendes', 6, '33344455528', '41993033013', 'Pediatria - Bronquiolite viral aguda');
+
+INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico) 
+VALUES ('Roberto Carlos Freitas', 52, '33344455529', '41993033014', 'Traumatismo cranioencefálico leve');
+
+INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico) 
+VALUES ('Aline Cristina Peixoto', 44, '33344455530', '41993033015', 'Reação anafilática controlada');
+
+
+
+
+INSERT INTO consultorios_medicos (bloco, numero, funcionario_id) 
+VALUES (1, 105, 11);
+
+INSERT INTO consultorios_medicos (bloco, numero, funcionario_id) 
+VALUES (1, 106, 12);
+
+INSERT INTO consultorios_medicos (bloco, numero, funcionario_id) 
+VALUES (1, 107, 13);
+
+INSERT INTO consultorios_medicos (bloco, numero, funcionario_id) 
+VALUES (1, 108, 14);
+
+INSERT INTO consultorios_medicos (bloco, numero, funcionario_id) 
+VALUES (2, 205, 15);
+
+INSERT INTO consultorios_medicos (bloco, numero, funcionario_id) 
+VALUES (2, 206, 16);
+
+INSERT INTO consultorios_medicos (bloco, numero, funcionario_id) 
+VALUES (2, 207, 17);
+
+INSERT INTO consultorios_medicos (bloco, numero, funcionario_id) 
+VALUES (2, 208, 18);
+
+INSERT INTO consultorios_medicos (bloco, numero, funcionario_id) 
+VALUES (3, 303, 19);
+
+INSERT INTO consultorios_medicos (bloco, numero, funcionario_id) 
+VALUES (3, 304, 20);
+
+INSERT INTO consultorios_medicos (bloco, numero, funcionario_id) 
+VALUES (3, 305, 11);
+
+INSERT INTO consultorios_medicos (bloco, numero, funcionario_id) 
+VALUES (3, 306, 12);
