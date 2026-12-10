@@ -53,18 +53,6 @@ CREATE TABLE farmacia (
 );
 
 
-INSERT INTO farmacia (lote, quantidade, data_validade, estoque_remedio_id, funcionario_id) VALUES
-('FARM-2026-001', 150, '2027-08-15', 1, 11), -- Carlos Silva
-('FARM-2026-002', 300, '2028-01-20', 2, 12), -- Ana Souza
-('FARM-2026-003', 80,  '2027-05-10', 3, 13), -- Mariana Oliveira
-('FARM-2026-004', 500, '2028-06-30', 4, 14), -- João Pedro Santos
-('FARM-2026-005', 45,  '2027-03-12', 5, 15), -- Beatriz Lima
-('FARM-2026-006', 220, '2027-11-25', 6, 16), -- Lucas Almeida
-('FARM-2026-007', 100, '2028-04-18', 7, 17), -- Fernanda Costa
-('FARM-2026-008', 600, '2028-09-05', 8, 18), -- Gabriel Martins
-('FARM-2026-009', 60,  '2027-07-22', 9, 19), -- Juliana Ribeiro
-('FARM-2026-010', 410, '2028-02-14', 10, 20); -- Rafael Rocha
-
 
 
 

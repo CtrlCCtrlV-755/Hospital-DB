@@ -17,24 +17,7 @@ INSERT INTO funcionario (nome, idade, cpf, telefone,) VALUES
 
 
 
----------------- PACIENTES ------------------
-
-INSERT INTO pacientes (nome, idade, cpf, telefone, diagnostico) VALUES
-('jair pinto', '67', '23167509821', '41 92393276', 'corto o dedão com a faca'),
-('larissa ferreira', '17', '41893563','dor de garganta','2782542821'),
-('mathues sukuna da silva', '16', '735359821', '3786353', 'enxaqueca, dor de garganta, febre'),
-('arthur stark', '17', '678598522', '2867353', 'dor de barriga, diarreia'),
-('João Pedro', 25, '12345678901', '41987654321', 'Gripe'),
-('Mario perreira', 32, '23456789012', '41987654322', 'Diabetes tipo 2'),
-('Carlos Henrique ', 45, '34567890123', '41987654323', 'Hipertensão'),
-('Ana Clara ', 28, '45678901234', '41987654324', 'Enxaqueca'),
-('brian Gabriel', 19, '56789012345', '41987654325', 'Asma'),
-('Juliana Martins, 54, '67890123456', '41987654326', 'Colesterol alto');
-
-
-
-
-CREATE TABLE procedimentos ( id INT AUTO_INCREMENT,
+CREATE TABLE procedimentos ( id INT PRIMARY KEY AUTO_INCREMENT,
 nome VARCHAR(100) NOT NULL,
 FOREIGN KEY (id) REFERENCES pacientes (id),
  FOREIGN KEY (id) REFERENCES funcionarios (id), numero_sala INT NOT NULL );
