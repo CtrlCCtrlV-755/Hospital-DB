@@ -347,11 +347,7 @@ VALUES ('Convênio Paciente / Acompanhante', 18.00);
 INSERT INTO convenios (tipo_convenio, preco) 
 VALUES ('Convênio Médico / Corpo Clínico', 90.00);
     
-INSERT INTO convenios (tipo_convenio, preco) 
-VALUES ('Motocicleta - Mensal', 80.00);
-    
-INSERT INTO convenios (tipo_convenio, preco) 
-VALUES ('Motocicleta - Diária', 15.00);
+
 
 
 
